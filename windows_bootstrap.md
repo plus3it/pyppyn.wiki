@@ -5,6 +5,7 @@
 $SaveDir = "C:\Temp"
 $PythonUrl = "https://www.python.org/ftp/python/3.6.5/python-3.6.5-amd64.exe"
 $GitUrl = "https://github.com/git-for-windows/git/releases/download/v2.17.1.windows.2/Git-2.17.1.2-64-bit.exe"
+$Repo = "pyppyn"
 
 # Init
 [Net.ServicePointManager]::SecurityProtocol = "Ssl3, Tls, Tls11, Tls12"
@@ -93,8 +94,9 @@ Write-Verbose "Reset the PATH environment for this shell"
 
 Write-Verbose "Complete!"
 
+
 python -m pip install --upgrade pip setuptools virtualenv
-git clone -q --branch=dev https://github.com/YakDriver/pyppyn.git C:\projects\pyppyn
+git clone -q --branch=dev https://github.com/YakDriver/${Repo}.git C:\projects\${Repo}
 
 $venv = "C:\venv"
 mkdir $venv
@@ -102,5 +104,7 @@ virtualenv $venv
 cd $venv\Scripts
 .\activate
 
+cd C:\projects\${Repo}
+pip install --editable .
 
 ```
