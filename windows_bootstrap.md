@@ -93,4 +93,6 @@ Write-Verbose "Reset the PATH environment for this shell"
 
 Write-Verbose "Complete!"
 
+python -m pip install --upgrade pip setuptools
+
 ```
