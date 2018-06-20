@@ -104,6 +104,8 @@ virtualenv $venv
 cd $venv\Scripts
 .\activate
 
+pip install pytest
+
 cd C:\projects\${Repo}
 pip install --editable .
 
