@@ -96,5 +96,11 @@ Write-Verbose "Complete!"
 python -m pip install --upgrade pip setuptools virtualenv
 git clone -q --branch=dev https://github.com/YakDriver/pyppyn.git C:\projects\pyppyn
 
+$venv = "C:\venv"
+mkdir $venv
+virtualenv $venv
+cd $venv\Scripts
+.\activate
+
 
 ```
