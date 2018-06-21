@@ -110,7 +110,7 @@ cd C:\projects\${Repo}
 pip install --editable .
 
 # cd ..
-# git clone -q --branch=dev https://github.com/plus3it/watchmaker.git C:\projects\watchmaker
+# git clone -q --branch=develop https://github.com/plus3it/watchmaker.git C:\projects\watchmaker
 # git submodule update --init --recursive
 
 ```
