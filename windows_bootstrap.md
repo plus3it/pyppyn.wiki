@@ -4,7 +4,7 @@
 
 $SaveDir = "C:\Temp"
 $PythonUrl = "https://www.python.org/ftp/python/3.6.5/python-3.6.5-amd64.exe"
-$GitUrl = "https://github.com/git-for-windows/git/releases/download/v2.17.1.windows.2/Git-2.17.1.2-64-bit.exe"
+$GitUrl = "https://github.com/git-for-windows/git/releases/download/v2.18.0.windows.1/Git-2.18.0-64-bit.exe"
 $Repo = "pyppyn"
 
 # Init
